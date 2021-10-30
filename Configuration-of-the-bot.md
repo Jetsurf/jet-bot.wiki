@@ -27,7 +27,7 @@
 
 - `home_server`: This is your home server that your owners will be obtained from. You are able to invite your bot into more servers, but up to the 100 allowed until you are required to become verified. Your self-hosted bot is not allowed to become verified.
 
-- `hosted_url`: The `https://fqdn.of.your.host` or `https://db-files.crmea.de` if you would like support for everything but acnh profile pictures. See ## Webhost for more
+- `hosted_url`: The `https://fqdn.of.your.host` or `https://db-files.crmea.de` if you would like support for everything but acnh profile pictures. See [Webhost](#Webhost) for more
 
 - `web_dir`: The $WEBROOT with the db-files/* files copied into it, also requires the bot service user has write permissions to $WEBROOT/acprofiles.
 
