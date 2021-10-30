@@ -33,7 +33,7 @@ Needs a local webhost running. Images and ACNH profile pictures are only feature
 
 - ACNH temp dir
   - Add bot service user to local web service user group
-  - Copy jet-bot/db-files to root of webserver directory
+  - Copy jet-bot/db-files/* to root of webserver directory
   - Ensure bot user can write to $WEBROOT/acprofiles
 
 - HTTPS Required for discord embeds
