@@ -45,3 +45,9 @@ Images for `/maps callouts` and ACNH profile pictures are only features affected
 - HTTPS Required for discord embeds
   - This is why we we aren't providing a web host with the bot
   - Certbot highly recommended
+
+## Tips
+
+The `/voice play sounds` command requires .mp3 files be used as of now. It is assumed that all files are volume normalized. This is ran on the production sound clips as a starting point to help you
+
+- `find . -name "*.mp3" -exec mp3gain -T -r -d -18dB {} \;`
