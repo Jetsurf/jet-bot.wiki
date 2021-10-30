@@ -18,7 +18,7 @@
 
 - `token`: Is the token obtained from the Discord developer portal.
 
-- `output_to_log`: If set to true, it the bot will output almost nothing once running, and instead output its log and error log to files in `jet-bot/logs`
+- `output_to_log`: If set to true, it the bot will output almost nothing once running, and instead output its log and error log to files in `jet-bot/logs` If set to false, it will output normally to stdout/err
 
 - `soundsdir`: A directory for soundclips to be played with `/voice play sound` 
 
