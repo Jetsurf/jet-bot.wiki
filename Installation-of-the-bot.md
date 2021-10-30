@@ -1,5 +1,3 @@
-# Installation of the Bot
-
 ## Requirements
 
 Python 3.8 or higher is required. Due to this requirement, it is highly recommended that your distro of choice supports this out of the box. 
