@@ -16,21 +16,14 @@
 }
 ~~~
 
-`token` - Is the token obtained from the Discord developer portal.
-
-`output_to_log` - If set to true, it the bot will output almost nothing once running, and instead output its log and error log to files in `jet-bot/logs`
-
-`soundsdir` - A directory for soundclips to be played with `/voice play sound` 
-
-`help` - The full path of the `jet-bot/help` folder, is used for !help (will be removed in the future)
-
-`mysql_*` - These are the host/user/pw/db of your mysql setup.
-
-`home_server` - This is your home server that your owners will be obtained from. You are able to invite your bot into more servers, but up to the 100 allowed until you are required to become verified. Your self-hosted bot is not allowed to become verified.
-
-`hosted_url` - The `https://fqdn.of.your.host` or `https://db-files.crmea.de` if you would like support for everything but acnh profile pictures
-
-`web_dir` - The $WEBROOT with the db-files/* files copied into it, also requires the bot service user has write permissions to $WEBROOT/acprofiles.
+- `token`: Is the token obtained from the Discord developer portal.
+- `output_to_log`: If set to true, it the bot will output almost nothing once running, and instead output its log and error log to files in `jet-bot/logs`
+- `soundsdir`: A directory for soundclips to be played with `/voice play sound` 
+- `help`: The full path of the `jet-bot/help` folder, is used for !help (will be removed in the future)
+- `mysql_*`: These are the host/user/pw/db of your mysql setup.
+- `home_server`: This is your home server that your owners will be obtained from. You are able to invite your bot into more servers, but up to the 100 allowed until you are required to become verified. Your self-hosted bot is not allowed to become verified.
+- `hosted_url`: The `https://fqdn.of.your.host` or `https://db-files.crmea.de` if you would like support for everything but acnh profile pictures
+- `web_dir`: The $WEBROOT with the db-files/* files copied into it, also requires the bot service user has write permissions to $WEBROOT/acprofiles.
 
 ## Webhost
 
