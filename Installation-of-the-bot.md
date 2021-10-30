@@ -8,10 +8,8 @@ Python 3.8 or higher is required. Due to this requirement, it is highly recommen
 
 Pull down the bot repo from github
 
-~~~
-git clone https://github.com/Jetsurf/jet-bot.git
-cd jet-bot
-~~~
+~~~git clone https://github.com/Jetsurf/jet-bot.git
+cd jet-bot~~~
 
 Use pip3 to setup the required python libraries
 
@@ -19,13 +17,11 @@ Use pip3 to setup the required python libraries
 
 At the time of writing, the pip3 provided installation of pycord is not supported, do a git install with the following
 
-{
-cd ..
+~~~cd ..
 git clone https://github.com/Pycord-Development/pycord.git
 cd pycord
 pip3 install .[voice]
-cd ../jet-bot
-}
+cd ../jet-bot~~~
 
 systemd service(?)
 
