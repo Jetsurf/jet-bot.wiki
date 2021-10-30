@@ -8,10 +8,10 @@ Python 3.8 or higher is required. Due to this requirement, it is highly recommen
 
 Pull down the bot repo from github
 
-{
+~~~
 git clone https://github.com/Jetsurf/jet-bot.git
 cd jet-bot
-}
+~~~
 
 Use pip3 to setup the required python libraries
 
