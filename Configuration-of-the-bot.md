@@ -29,13 +29,13 @@
 
 - `hosted_url`: The `https://fqdn.of.your.host` or `https://db-files.crmea.de` if you would like support for everything but acnh profile pictures. See [Webhost](#Webhost) for more
 
-- `web_dir`: The $WEBROOT with the db-files/* files copied into it, also requires the bot service user has write permissions to $WEBROOT/acprofiles.
+- `web_dir`: The $WEBROOT with the db-files/* files copied into it, also requires the bot service user has write permissions to $WEBROOT/acprofiles. See [Webhost](#Webhost) for more
 
 ## Webhost
 
 For all features to be enabled in the bot, a locally running webhost is needed. 
 
-Images for `/maps callouts` and ACNH profile pictures are only features affected not using this. If you would like `/maps callouts` functional, but don't care about acnh profile pictures, feel free to use the url: [https://db-files.crmea.de](https://db-files.crmea.de) in your config for `hosted_url`.
+Images for `/maps callouts` and ACNH profile pictures are only features affected not using this. If you would like `/maps callouts` functional, but don't care about acnh profile pictures, feel free to use the url: [https://db-files.crmea.de](https://db-files.crmea.de) in your config for `hosted_url`, but leave `web_dir` blank.
 
 - ACNH temp dir
   - Add bot service user to local web service user group
