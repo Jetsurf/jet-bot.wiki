@@ -1,0 +1,41 @@
+# Config file explaination
+
+~~~
+{
+	"token"			: "",
+	"output_to_log" : true,
+	"soundsdir"		: "",
+	"help"			: "",
+	"mysql_host"	: "",
+	"mysql_user"	: "",
+	"mysql_pw"		: "",
+	"mysql_db"		: "",
+	"home_server"	: "",
+	"hosted_url"	: "",
+	"web_dir"		: ""
+}
+~~~
+
+`token` - Is the token obtained from the Discord developer portal.
+`output_to_log` - If set to true, it the bot will output almost nothing once running, and instead output its log and error log to files in `jet-bot/logs`
+`soundsdir` - A directory for soundclips to be played with `/voice play sound` 
+`help` - The full path of the `jet-bot/help` folder, is used for !help (will be removed in the future)
+`mysql_*` - These are the host/user/pw/db of your mysql setup.
+`home_server` - This is your home server that your owners will be obtained from. You are able to invite your bot into more servers, but up to the 100 allowed until you are required to become verified. Your self-hosted bot is not allowed to become verified.
+`hosted_url` - The `https://fqdn.of.your.host` or `https://db-files.crmea.de` if you would like support for everything but acnh profile pictures
+`web_dir` - The $WEBROOT with the db-files/* files copied into it, also requires the bot service user has write permissions to $WEBROOT/acprofiles.
+
+## Webhost
+
+For all features to be enabled in the bot, a locally running webhost is needed. 
+
+Images for `/maps callouts` and ACNH profile pictures are only features affected not using this. If you would like `/maps callouts` functional, but don't care about acnh profile pictures, feel free to use the url: [https://db-files.crmea.de](https://db-files.crmea.de) in your config for `hosted_url`.
+
+- ACNH temp dir
+  - Add bot service user to local web service user group
+  - Copy jet-bot/db-files/* to root of webserver directory
+  - Ensure bot user can write to $WEBROOT/acprofiles
+
+- HTTPS Required for discord embeds
+  - This is why we we aren't providing a web host with the bot
+  - Certbot highly recommended
