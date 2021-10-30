@@ -1,4 +1,4 @@
-# Config file explaination
+# Config file explanation
 
 ~~~
 {
