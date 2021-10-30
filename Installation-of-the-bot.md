@@ -26,16 +26,3 @@ cd ../jet-bot
 ~~~
 
 systemd service(?)
-
-## Web Host Explaination
-
-Needs a local webhost running. Images and ACNH profile pictures are only features affected not using this.
-
-- ACNH temp dir
-  - Add bot service user to local web service user group
-  - Copy jet-bot/db-files/* to root of webserver directory
-  - Ensure bot user can write to $WEBROOT/acprofiles
-
-- HTTPS Required for discord embeds
-  - This is why we we aren't providing a web host with the bot
-  - Certbot highly recommended
