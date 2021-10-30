@@ -2,17 +2,17 @@
 
 ~~~
 {
-	"token"			: "",
+	"token"		: "",
 	"output_to_log" : true,
-	"soundsdir"		: "",
-	"help"			: "",
+	"soundsdir"	: "",
+	"help"		: "",
 	"mysql_host"	: "",
 	"mysql_user"	: "",
-	"mysql_pw"		: "",
-	"mysql_db"		: "",
+	"mysql_pw"	: "",
+	"mysql_db"	: "",
 	"home_server"	: "",
 	"hosted_url"	: "",
-	"web_dir"		: ""
+	"web_dir"	: ""
 }
 ~~~
 
