@@ -32,3 +32,9 @@ The bot will automatically create the proper tables once it runs for the first t
 ## Before Running
 
 Ensure the bot is invited to your sever and complete [configuration of the bot](https://github.com/Jetsurf/jet-bot/wiki/Configuration-of-the-bot)
+
+You can construct an invite link using the following:
+
+`https://discord.com/oauth2/authorize?client_id={YOURBOTID}&permissions=3426368&scope=bot%20applications.commands`
+
+Simply replace '{YOURBOTID}' in the url with the Discord ID of your newly created bot and use the link to invite it.
