@@ -28,3 +28,7 @@ cd ../jet-bot
 ## Mysql Setup
 
 The bot will automatically create the proper tables once it runs for the first time.
+
+## Before Running
+
+Ensure the bot is invited to your sever and complete [configuration of the bot](https://github.com/Jetsurf/jet-bot/wiki/Configuration-of-the-bot)
