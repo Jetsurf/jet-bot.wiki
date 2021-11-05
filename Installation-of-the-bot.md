@@ -25,4 +25,6 @@ pip3 install .[voice]
 cd ../jet-bot
 ~~~
 
-systemd service(?)
+## Mysql Setup
+
+The bot will automatically create the proper tables once it runs for the first time.
