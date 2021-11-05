@@ -51,3 +51,7 @@ Images for `/maps callouts` and ACNH profile pictures are only features affected
 The `/voice play sounds` command requires .mp3 files be used as of now. It is assumed that all files are volume normalized. This is ran on the production sound clips as a starting point to help you
 
 - `find . -name "*.mp3" -exec mp3gain -T -r -d -18dB {} \;`
+
+## Once Running
+
+After the bot has ran, and has slash commands populated, you can run `/owner emotes` to define custom emotes to use in embeds and `/weapons stats` (are used for turf/ranked/league icons and ink turfed badges). If you do not run this, no emote will be shown in place in the embeds that use them.
