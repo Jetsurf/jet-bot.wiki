@@ -11,7 +11,7 @@
 	"mysql_pw"	: "",
 	"mysql_db"	: "",
 	"home_server"	: "",
-	"hosted_url"	: "",
+	"hosted_url"	: "https://db-files.crmea.de",
 	"web_dir"	: ""
 }
 ~~~
@@ -37,10 +37,11 @@ For all features to be enabled in the bot, a locally running webhost is needed.
 
 Images for `/maps callouts` and ACNH profile pictures are only features affected not using this. If you would like `/maps callouts` functional, but don't care about acnh profile pictures, feel free to use the url: [https://db-files.crmea.de](https://db-files.crmea.de) in your config for `hosted_url`, but leave `web_dir` blank.
 
-- ACNH temp dir
-  - Add bot service user to local web service user group
+- Webroot Setup
   - Copy jet-bot/db-files/* to root of webserver directory
   - Ensure bot user can write to $WEBROOT/acprofiles
+    - Due to NSO endpoints requiring tokens to view images, this is required to make them public
+  - Configure webhost to use https, restrict indexing on all dirs (optional)
 
 - HTTPS Required for discord embeds
   - This is why we we aren't providing a web host with the bot
