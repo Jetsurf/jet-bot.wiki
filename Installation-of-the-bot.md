@@ -15,13 +15,18 @@ Use pip3 to setup the required python libraries
 
 `pip3 install -r requirements.txt`
 
+[PyNSO](https://github.com/Jetsurf/pynso) is now required. As that is still in early development, use a git install.
+
 At the time of writing, the pip3 provided installation of pycord is not supported, do a git install with the following
 
 ~~~
 cd ..
 git clone https://github.com/Pycord-Development/pycord.git
+git clone https://github.com/Jetsurf/pynso
 cd pycord
 pip3 install .[voice]
+cd ../pynso
+pip3 install .
 cd ../jet-bot
 ~~~
 
